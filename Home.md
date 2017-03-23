@@ -1,6 +1,9 @@
 # 1)Team and Title Details
-
-![](wiki/Penguins.jpg)
+Battleship
+Team 1:
+Madelin - 100075105
+Nicholas - 100067351
+Khaled - 100082095
 
 ***
 
