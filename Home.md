@@ -17,6 +17,11 @@ Battleship is a two-player guessing game where each player will deploy their fle
 ***
 
 # 4) User Interface
+Main Menu - In this part it will show it's title and background picture of the Battleship and also few selection such as start game button, exit game button and setting configuration button for the player to select. 
+
+Game score - This will display the score once the player wins the game and the score will be displayed up in the end of the game. During the game a small section at the top left corner will show its current score during the game to let know how much has the player score during the game.
+
+Start Game - Player will need to key in any desire username to identify itself when the player plays the game. 
 
 ***
 
