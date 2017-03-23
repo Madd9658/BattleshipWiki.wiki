@@ -8,6 +8,7 @@
 ***
 
 # 2)Overview of the gameplay
+Battleship is a two-player guessing game where each player will deploy their fleet against their opponents. This game is entirely based on luck and some logic and do not requires any experience in gaming to play it. Battleship will be made available to Windows only. The game will be based in a very war-like theme to provide some battleship 'feeling' to it, and of course, a challenging-like sound effects will be added to provide immersion along with sounds of explosion and so on.
 
 ***
 
@@ -28,6 +29,8 @@ Playing specific sounds when a bombardment hits or miss.
 Display successful hits image such as explosion.
 Play error sound when a player tries to bombard the same position twice.
 Display win message when a player destroys the entire opponent's fleet.
+
+***
 
 # 6)Assets
 
