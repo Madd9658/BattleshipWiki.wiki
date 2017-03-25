@@ -21,7 +21,11 @@ Main Menu - In this part it will show it's title and background picture of the B
 
 Game score - This will display the score once the player wins the game and the score will be displayed up in the end of the game. During the game a small section at the top left corner will show its current score during the game to let know how much has the player score during the game.
 
-Start Game - Player will need to key in any desire username to identify itself when the player plays the game. 
+Start Game - Player will need to key in any desire username to identify itself when the player plays the game in the text box given. Start button will allow the player to proceed to play the game. An exit button will exit the player out of the game. 
+
+End Game - once the game ends a scoreboard will appear with a list of players from the highest to the lowest with the rank the player is in and the total score that player has score throughout the game.
+
+Exiting Game - game will be paused, a popup box will appear with a message given to confirm if the player wants to exit/forfeit the game.
 
 ***
 
