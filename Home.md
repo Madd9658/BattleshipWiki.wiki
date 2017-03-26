@@ -44,6 +44,24 @@ Other game mechanics includes:
 ***
 
 # 6)Assets
+Assets for battleship game(images and sound)
+We need to include proper sound effects based on every image which will attract the users to play the game. The sounds will not be much of a higher quality but eligible enough to understand the situation according to the image that will appear. Here are the lists of specific sounds and images that we need to provide to the game.
+
+Sound:
+1) Background music
+2) Win and Lose sound effects
+3) Attacking sound effect
+4) Game Play / Pause sound effect
+5)  Error sound effect
+7) Opponent getting hit sound effect
+
+Images:
+1) Main menu
+2) Ships
+3) Board 
+4) Start/End screen
+5) Background 
+6) Score image
 
 
 
