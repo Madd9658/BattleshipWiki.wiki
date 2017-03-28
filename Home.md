@@ -13,8 +13,9 @@ Battleship is a two-player guessing game where each player will deploy their fle
 ***
 
 # 3) Game screens and flow 
-Initially when the user starts the game they will be able to see the options in the main menu like Select adventure, View hall of fame, Help, About and quit option. If the user wants to start the game the user can click on the Select adventure button and start the game, in between if the user wants to quit the game they can press the “q” key button and then they can quit the game else if the user continues the game and achieves a new high score they will be recorded in the hall of fame automatically.
+Initially when the user starts the game they will be able to see the options in the main menu like Start Game, View High Score , Help, About and quit option. If the user wants to start the game the user can click on the Select adventure button and start the game, in between if the user wants to quit the game they can press the “q” key button and then they can quit the game else if the user continues the game and achieves a new high score they will be recorded in the hall of fame automatically.
 If a new user wants to know about the game they can use the about option from the main menu to know about the game. The help option in the menu will help the user to know how to play the game. This is how options are going to be linked from the main menu.
+
 
 ***
 
