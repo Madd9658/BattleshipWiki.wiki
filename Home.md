@@ -67,8 +67,84 @@ Images:
 
 ***
 
-# List of files that are not required or needed
+# List of all files and its descriptions
 
+**High Score Controller**
+***
+
+It controls the display of high score and collects the high score for the player.
+
+**Menu Controller**
+***
+
+It handles the drawing and the user interactions in the menus. It consists of main menu, game menu and settings menu.
+
+Utility Functions
+This function allows the user to draw and interact with the mouse.
+
+Game State
+It represents the current situation of the game, it is used to control the action and the view display to the player
+
+Game Resources
+This file helps to load the fonts, images, sound and different type of animations.
+
+Game Logic
+The file runs the game by initializing the graphics and sound
+
+Game Controller
+It is responsible for controlling the game, view current situation of the game and handle user input.
+
+End game controller
+Manages the interactions at the end of the game.
+
+Discovery Control
+Battle phase is handled by this function.
+
+Deployment Controller
+It controls the players actions.
+
+AI Hard player
+AIHardPlayer is a type of player, which will know directions of ships. When    it finds 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. If it is still not destroyed, then the AI knows it has hit multiple ships, then it will try to destroy all around the tiles that have been hit. 
+ 
+AI Medium player
+This AI will try to destroy a ship if it finds the ship.
+
+AI Option
+It has different AI levels
+
+AI Player
+This AI can randomly deploy ships and also has the ability to generate cordinates and shoot at tiles.
+
+Attack Result
+Provides result after a shot has been fired
+Battle Ships game
+It performs a huge task of the game. It adds 2 players in the game and makes sure both players ships are deployed before starting the game. It allows the player to shoot and swap turns between player and also checks if the players are destroyed.
+
+Direction
+Direction of the ship can be changed.
+
+I Sea Grid
+Allows each player to see and attack opponents grid
+
+Player
+It has its own player grid, is able to see the enemy grid, it also checks if all the ships are deployed and if all ships are destroyed.
+
+Result of Attack
+It shows the result of an attack, such as if the player is hit , destroyed or missed.
+
+Sea Grid
+The grid upon which the ships are destroyed.
+
+Sea Grid Adapter
+It allows change in a sea grid view. Whenever a ship is present, it changes the display into a sea tile instead of a ship tile
+
+Ship
+It shows the details of the ship such as ship name, size, location and the number of hits and also shows if its deployed or destroyed.
+Ship Name
+Shows name of the ships in the game
+
+Tile
+It knows the location on the grid, if it is a ship or if it has been shot before.
 
 
 
