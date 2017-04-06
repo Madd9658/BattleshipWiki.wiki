@@ -177,6 +177,10 @@ All the codes that are available are enough, all the resources that is already a
 
 ***
 # Extension Ideas 
+For this battle ship game we decided to add in few ideas in to improve the game features
+- better theme sound
+- background picture
+- new user interface 
 
 ***
 
