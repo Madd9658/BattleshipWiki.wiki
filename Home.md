@@ -174,3 +174,9 @@ There is a issue with the reset button when trying to restart the game. The ship
 ***
 
 All the codes that are available are enough, all the resources that is already available are important too.
+
+***
+# Extension Ideas 
+
+***
+
