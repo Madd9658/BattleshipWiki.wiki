@@ -166,7 +166,11 @@ Shows name of the ships in the game
 It knows the location on the grid, if it is a ship or if it has been shot before.
 
 
-
 ****
+#Functional issues
+The ships in the game are not aligned with cursor, the ship disappears when the when trying to alter the position in the grid. The ships must alter position aligned with the cursor in the grid. 
+There is a issue with the reset button when trying to restart the game. The ships cannot fit the board due to technical issues.
+
+***
 
 All the codes that are available are enough, all the resources that is already available are important too.
