@@ -168,4 +168,5 @@ It knows the location on the grid, if it is a ship or if it has been shot before
 
 
 ****
-All the codes that are available are enough, all the resources available are important too.
+
+All the codes that are available are enough, all the resources that is already available are important too.
