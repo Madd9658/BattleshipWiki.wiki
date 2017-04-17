@@ -172,8 +172,8 @@ The ships in the game are not aligned with cursor, the ship disappears when the 
 There is a issue with the reset button when trying to restart the game. The ships cannot fit the board due to technical issues.
 
 ***
-
-All the codes that are available are enough, all the resources that is already available are important too.
+# Resources not being used or required.
+All the codes that are available, are enough and all the resources that is already available are important too. So there is no code or resources that are unimportant for the battleship game.
 
 ***
 # Extension Ideas 
