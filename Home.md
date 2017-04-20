@@ -169,7 +169,7 @@ It knows the location on the grid, if it is a ship or if it has been shot before
 ****
 # Functional issues
 The ships in the game are not aligned with cursor, the ship disappears when the when trying to alter the position in the grid. The ships must alter position aligned with the cursor in the grid. 
-There is a issue with the reset button when trying to restart the game. The ships cannot fit the board due to technical issues.
+There is a issue with the reset button when trying to restart the game. The ships cannot fit the board due to technical issues. The button to adjust the position of the ship whether it is horizontal or vertical is also not working. By default the button to position the ships is vertical, once changing it to horizontal, the vertical button does not work anymore. High score is also not recorded after a match possibly cause by the unavailability key in player name so that the program could record the player's name.
 
 ***
 # Resources not being used or required.
